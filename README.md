@@ -121,3 +121,24 @@ Create and update requests use a JSON employee object with `name`, `email`, `pho
 The employee model requires all six employee fields. It trims names, department, designation, and email; converts email to lowercase; checks email format; requires a 10-digit phone number; and requires salary to be greater than zero. The add form also checks phone length and positive salary before sending the request.
 
 For create and update operations, Mongoose validation errors return `400` with a readable message and field error list. Duplicate email errors return `409`. Update and delete requests validate the MongoDB ID and return `400` if it is invalid, or `404` if no employee with that ID exists. Unexpected controller errors return a safe `500` message.
+
+## 11. AI Development Experience – Code0
+
+I used the Code0 VS Code extension as an AI development assistant during this project. It helped me review the application, identify improvements, and implement selected changes. I reviewed the generated code and independently verified the relevant functionality.
+
+### Code0 Activities
+
+1. **Project Review:** Used Code0 to review the MERN project and identify areas for improvement.
+2. **Frontend API Configuration:** Used Code0 to configure the API base URL through environment variables.
+3. **Backend Validation:** Used Code0 to improve validation, invalid ID handling, and duplicate email error responses.
+4. **404 Error Handling:** Used Code0 to add handling for unknown API routes.
+5. **Project Documentation:** Used Code0 to create the project README.
+
+For verification, I tested employee CRUD operations, duplicate email handling, invalid employee IDs, and frontend functionality using the browser and Postman.
+
+## 12. Known Limitations
+
+- The application currently focuses on basic employee management operations.
+- User authentication and role-based access control are not implemented.
+- Automated unit and integration tests have not been added.
+- The application requires a valid MongoDB connection to run.
